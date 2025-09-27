@@ -38,6 +38,15 @@
 ### Database Technologies
 
 - ✅ **SQL Server** & **T-SQL**
+
+---
+
+## 💡 General Programming
+
+- ✅ **General Programming Concepts** - [📖 General Programming Q&A](./general-programming.md)
+
+This section covers general programming concepts, patterns, and best practices that are relevant across languages and technologies.
+
 - ✅ **PostgreSQL** & **Advanced Database Features** - [📖 PostgreSQL Q&A](./databases/postgresql/postgresql.md)
 - ✅ **General Database Concepts** - [📖 General DB Q&A](./databases/general.md)
 - ✅ **Database Design** & **Normalization**
